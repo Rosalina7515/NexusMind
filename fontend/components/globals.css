@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 强制深色模式与全屏重置 */
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 0, 0, 0;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: black;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 防止 3D 画布出现滚动条 */
+}
+
+/* 输入框聚焦时去掉默认的外边框 */
+input:focus {
+  outline: none;
+}

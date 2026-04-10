@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  neo4j:
+    image: neo4j:5.12.0
+    ports:
+      - "7474:7474"  # 浏览器可视化界面
+      - "7687:7687"  # Bolt 数据库连接端口
+    environment:
+      - NEO4J_AUTH=neo4j/nexusmind_password # 默认账号密码
+    volumes:
+      - ./data/neo4j:/data
