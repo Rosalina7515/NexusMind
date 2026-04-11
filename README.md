@@ -22,9 +22,23 @@
 * **💬 GraphRAG:** Reasoning strictly based on your private logical network.
 
 ### 🚀 Quick Start
-1. **Start Neo4j:** `docker-compose up -d`
-2. **Backend:** `cd backend && uvicorn main:app --reload`
-3. **Frontend:** `cd frontend && npm run dev`
+
+**1. Start Neo4j:**
+```bash
+docker-compose up -d
+```
+
+**2. Backend:**
+```bash
+cd backend
+uvicorn main:app --reload
+```
+
+**3. Frontend:**
+```bash
+cd frontend
+npm run dev
+```
 
 ---
 
@@ -44,9 +58,23 @@
 * **💬 混合检索对话:** 结合向量与图谱，实现无幻觉的精准问答。
 
 ### 🚀 快速启动
-1. **启动数据库:** `docker-compose up -d`
-2. **启动后端:** `cd backend && uvicorn main:app --reload`
-3. **启动前端:** `cd frontend && npm run dev`
+
+**1. 启动数据库:**
+```bash
+docker-compose up -d
+```
+
+**2. 启动后端:**
+```bash
+cd backend
+uvicorn main:app --reload
+```
+
+**3. 启动前端:**
+```bash
+cd frontend
+npm run dev
+```
 
 ---
 
@@ -66,9 +94,23 @@
 * **💬 GraphRAG:** Raisonnement basé strictement sur votre réseau logique privé.
 
 ### 🚀 Démarrage rapide
-1. **Lancer Neo4j:** `docker-compose up -d`
-2. **Backend:** `cd backend && uvicorn main:app --reload`
-3. **Frontend:** `cd frontend && npm run dev`
+
+**1. Lancer Neo4j:**
+```bash
+docker-compose up -d
+```
+
+**2. Backend:**
+```bash
+cd backend
+uvicorn main:app --reload
+```
+
+**3. Frontend:**
+```bash
+cd frontend
+npm run dev
+```
 
 ---
 
