@@ -1,7 +1,9 @@
-# 🧠 NexusMind (Cognitive Synapse / 认知突触)
+# 🧠 NexusMind (Cognitive Synapse / 认知突触 / Synapse Cognitive)
 
 <p align="center">
-  <a href="#english"><b>English</b></a> | <a href="#简体中文"><b>简体中文</b></a>
+  <a href="#english"><b>English</b></a> | 
+  <a href="#简体中文"><b>简体中文</b></a> | 
+  <a href="#français"><b>Français</b></a>
 </p>
 
 ---
@@ -11,34 +13,64 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/release/python-3110/)
-[![Next.js 14](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
-[![Neo4j](https://img.shields.io/badge/Neo4j-Graph_Database-blue?logo=neo4j)](https://neo4j.com/)
 
-> **NexusMind** is a next-generation dynamic "Second Brain" powered by Multi-Agent systems and Graph Databases. 
-> It automatically ingests your fragmented thoughts, builds cross-dimensional knowledge synapses, and allows you to have deep conversations with your knowledge base within a vast 3D visual cosmos.
+> **NexusMind** is a next-generation dynamic "Second Brain" powered by Multi-Agent systems and Graph Databases. It automatically builds knowledge synapses in a vast 3D visual cosmos.
 
 ### ✨ Core Features
+* **🤖 Agentic Ingestion:** AI agents automatically extract logical relationships.
+* **🌌 3D Topology:** Physics-based 3D visualization of your knowledge.
+* **💬 GraphRAG:** Reasoning strictly based on your private logical network.
 
-* **🤖 Agentic Ingestion Engine:** Say goodbye to manual tagging. Built-in AI agents (**Extractor**, **Critic**, and **Synthesizer**) automatically extract high-quality entities and underlying logical relationships.
-* **🌌 3D Physics-Based Topology:** Ditch the boring tree directories. Powered by a physics engine built on `react-force-graph-3d`.
-* **🕸️ Ontology-Driven Storage:** Utilizing **Neo4j**, the system strictly separates the Source, Concept, and Reasoning layers.
-* **💬 GraphRAG Hybrid Chat Engine:** Combining vector search (for accuracy) with graph traversal (for depth).
+### 🚀 Quick Start
+1. **Start Neo4j:** `docker-compose up -d`
+2. **Backend:** `cd backend && uvicorn main:app --reload`
+3. **Frontend:** `cd frontend && npm run dev`
 
-### 🏗️ Architecture
+---
 
-```mermaid
-graph TD
-    User([👨‍💻 User]) -->|Inputs Idea/URL| API(FastAPI Gateway)
-    User <-->|GraphRAG Chat| Chat(Chat Engine)
-    
-    API --> AgentEngine[🤖 LangGraph Agent Engine]
-    AgentEngine -->|1. Extract| Extractor(Extractor)
-    Extractor -->|2. Review| Critic(Critic)
-    Critic -->|Reject| Extractor
-    Critic -->|3. Approve| Synthesizer(Synthesizer)
-    
-    Synthesizer -->|Cypher Write| Neo4j[(Neo4j DB)]
-    Synthesizer -->|Embedding Write| VectorDB[(Qdrant DB)]
-    
-    Neo4j -->|3D Data Stream| Frontend[🌌 Next.js 3D UI]
-    Frontend --> User
+<br>
+
+<a id="简体中文"></a>
+## 🧠 NexusMind (简体中文)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/release/python-3110/)
+
+> **NexusMind** 是一个基于多智能体和图数据库的下一代动态“第二大脑”。它能够自动建立知识突触，并在浩瀚的 3D 星空图谱中与你对话。
+
+### ✨ 核心特性
+* **🤖 多智能体摄入:** AI 智能体自动提炼逻辑关系。
+* **🌌 3D 知识拓扑:** 基于物理引擎的知识可视化呈现。
+* **💬 混合检索对话:** 结合向量与图谱，实现无幻觉的精准问答。
+
+### 🚀 快速启动
+1. **启动数据库:** `docker-compose up -d`
+2. **启动后端:** `cd backend && uvicorn main:app --reload`
+3. **启动前端:** `cd frontend && npm run dev`
+
+---
+
+<br>
+
+<a id="français"></a>
+## 🧠 NexusMind (Français)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/release/python-3110/)
+
+> **NexusMind** est un "Second Cerveau" dynamique de nouvelle génération, propulsé par des systèmes Multi-Agents et des bases de données orientées graphe. Il construit automatiquement des synapses de connaissances dans un cosmos visuel en 3D.
+
+### ✨ Caractéristiques principales
+* **🤖 Ingestion Agente:** Les agents IA extraient automatiquement les relations logiques.
+* **🌌 Topologie 3D:** Visualisation 3D de vos connaissances basée sur la physique.
+* **💬 GraphRAG:** Raisonnement basé strictement sur votre réseau logique privé.
+
+### 🚀 Démarrage rapide
+1. **Lancer Neo4j:** `docker-compose up -d`
+2. **Backend:** `cd backend && uvicorn main:app --reload`
+3. **Frontend:** `cd frontend && npm run dev`
+
+---
+
+### 📄 License / 许可证
+MIT License. Merci d'utiliser NexusMind !
