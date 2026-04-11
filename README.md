@@ -1,4 +1,4 @@
-# 🧠 NexusMind (Cognitive Synapse / 认知突触 / Synapse Cognitive)
+##  NexusMind (Cognitive Synapse / 认知突触 / Synapse Cognitive)
 
 <p align="center">
   <a href="#english"><b>English</b></a> | 
